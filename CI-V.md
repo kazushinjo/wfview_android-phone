@@ -54,6 +54,7 @@ and here the list of known CI-V addresses
 | IC-706MkII-G | 0x58 |	1998 | TTL				      |	auto |
 | IC-707       | 0x3E |	1993 | TTL				      | auto |
 | IC-7100      | 0x88 |	2012 | TTL				      |	auto |
+| IC-7110      | 0xBA |	2026 | TTL, USB, Bluetooth, Wifi	      |	auto |
 | IC-718       | 0x5E |	2001 | TTL				      |	auto |	
 | IC-7200      | 0x76 |	2007 | TTL				      |	auto |
 | IC-725       | 0x28 |	1988 | TTL				      |	1200 |
